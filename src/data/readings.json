@@ -1,0 +1,462 @@
+[
+  {
+    "id": "s01",
+    "date": "2026-10-05",
+    "title": "Jack and the Beanstalk",
+    "questions": [
+      {
+        "id": "s01-q1",
+        "question": "What did Jack get in exchange for his cow?",
+        "options": [
+          "a golden box filled with beans",
+          "a silver box filled with beans",
+          "a bronze box filled with beans",
+          "a copper box filled with beans"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "id": "s01-q2",
+        "question": "Who did Jack meet in the giant's castle?",
+        "options": [
+          "his mother",
+          "his father",
+          "Puss in Boots",
+          "a singing harp"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "id": "s01-q3",
+        "question": "How did Jack escape from the giant?",
+        "options": [
+          "he rode the golden goose",
+          "he used a parachute",
+          "he climbed down the beanstalk",
+          "he made a wish"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "id": "s01-q4",
+        "question": "Why was Jack's country so poor?",
+        "options": [
+          "the giant stole from everyone",
+          "it was devastated by war",
+          "it suffered a terrible flood",
+          "everyone had lost money by investing in crypto"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "s02",
+    "date": "2026-11-09",
+    "title": "Puss in Boots",
+    "questions": [
+      {
+        "id": "s02-q1",
+        "question": "What did the miller give to his youngest son?",
+        "options": [
+          "the mill",
+          "the donkey and cart",
+          "money",
+          "a cat"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "id": "s02-q2",
+        "question": "Who was living in the castle when Puss and Boots knocked on the door?",
+        "options": [
+          "the Duke",
+          "the king",
+          "an ogre",
+          "the cat"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "id": "s02-q3",
+        "question": "Why did the villagers agree to clean up the castle?",
+        "options": [
+          "they were hungry",
+          "they were poor",
+          "they were grateful",
+          "they were forced to do it"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "id": "s02-q4",
+        "question": "What word best describes Puss in Boots?",
+        "options": [
+          "intrepid",
+          "cowardly",
+          "fearful",
+          "agreeable"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "s03",
+    "date": "2026-11-16",
+    "title": "The Birds",
+    "questions": [
+      {
+        "id": "s03-q1",
+        "question": "Who were Pithetaerus and Euelpides looking for?",
+        "options": [
+          "Zeus",
+          "Hercules",
+          "Poseidon",
+          "Epops"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "id": "s03-q2",
+        "question": "What was Pithetaerus's plan?",
+        "options": [
+          "to sell pancakes",
+          "to make a lovely stew",
+          "to build a city in the clouds",
+          "to kill Zeus"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "id": "s03-q3",
+        "question": "Why were Pithetaerus and Euelpides running away from Athens?",
+        "options": [
+          "they lost their jobs",
+          "they owed a lot of money",
+          "they were kicked out",
+          "the city was destroyed by war"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "id": "s03-q4",
+        "question": "What did Pithetaerus want from Zeus?",
+        "options": [
+          "a cheese pizza",
+          "his scepter",
+          "his girlfriend",
+          "both his scepter and his girlfriend"
+        ],
+        "answerIndex": 3
+      }
+    ]
+  },
+  {
+    "id": "s04",
+    "date": "2026-11-23",
+    "title": "The Fiend",
+    "questions": [
+      {
+        "id": "s04-q1",
+        "question": "Who did Marusia meet at the party?",
+        "options": [
+          "an old man",
+          "a young man",
+          "a poor man",
+          "her mother"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "id": "s04-q2",
+        "question": "What was the gentleman doing in the church?",
+        "options": [
+          "eating someone",
+          "praying",
+          "donating money",
+          "donating blood"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "id": "s04-q3",
+        "question": "What did Marusia get from her grandmother?",
+        "options": [
+          "money",
+          "a silver bullet",
+          "some magic water",
+          "vampire repellent"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "id": "s04-q4",
+        "question": "Who was the fiend?",
+        "options": [
+          "Marusia's mother",
+          "Marusia's grandmother",
+          "Marusia",
+          "the handsome gentleman"
+        ],
+        "answerIndex": 3
+      }
+    ]
+  },
+  {
+    "id": "s05",
+    "date": "2026-11-30",
+    "title": "The Story of Madonna Francesca",
+    "questions": [
+      {
+        "id": "s05-q1",
+        "question": "Why did Francesca want to get rid of Alessandro and Rinuccio?",
+        "options": [
+          "they were very friendly and nice",
+          "they were very mean and cruel",
+          "they were very silly and annoying",
+          "they were trying to kidnap her"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "id": "s05-q2",
+        "question": "Which word best describes Rinuccio's personality?",
+        "options": [
+          "humble",
+          "modest",
+          "vain",
+          "responsible"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "id": "s05-q3",
+        "question": "What was Alessandro's task?",
+        "options": [
+          "to bring back Mr. Scannadio's corpse",
+          "to pretend to be Mr. Scannadio's corpse",
+          "to burn Mr. Scannadio's corpse",
+          "to kill Mr. Scannadio"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "id": "s05-q4",
+        "question": "Why did Rinuccio run away?",
+        "options": [
+          "he was worried about going to jail",
+          "he was worried about what Francesca would think of him",
+          "he was afraid of the ghost of Mr. Scannadio",
+          "Alessandro tried to kill him"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "s06",
+    "date": "2026-12-07",
+    "title": "Samson",
+    "questions": [
+      {
+        "id": "s06-q1",
+        "question": "What instructions did the angel give to Samson's mother?",
+        "options": [
+          "don't drink wine or eat bad food",
+          "don't get your hair cut until you give birth",
+          "don't smoke",
+          "leave your family and go to Vegas"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "id": "s06-q2",
+        "question": "How did Samson's parents feel about his choice of wife?",
+        "options": [
+          "they thought she was a great choice",
+          "they thought she was a bad choice",
+          "they had no strong feelings about her",
+          "they didn't know Samson got married"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "id": "s06-q3",
+        "question": "What was the source of Samson's power?",
+        "options": [
+          "gamma radiation",
+          "genetic mutation",
+          "his vow to God",
+          "he was bitten by a radioactive spider"
+        ],
+        "answerIndex": 2,
+        "note": "which was symbolized by his long hair"
+      },
+      {
+        "id": "s06-q4",
+        "question": "What was the answer to Samson's riddle?",
+        "options": [
+          "a restaurant",
+          "a beehive",
+          "a lion",
+          "a beehive inside of a dead lion"
+        ],
+        "answerIndex": 3
+      }
+    ]
+  },
+  {
+    "id": "s07",
+    "date": "2026-12-14",
+    "title": "Sleepy Hollow",
+    "questions": [
+      {
+        "id": "s07-q1",
+        "question": "Who was the scariest ghost in Sleepy Hollow?",
+        "options": [
+          "Ichabod Crane",
+          "Brom Bones",
+          "Mr. Van Tassel",
+          "the Headless Horseman"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "id": "s07-q2",
+        "question": "Why was Ichabod so eager to marry Katrina?",
+        "options": [
+          "she was beautiful",
+          "she was charming",
+          "she was rich",
+          "she was his cousin"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "id": "s07-q3",
+        "question": "What was Ichabod's relationship with Brom?",
+        "options": [
+          "they were best friends",
+          "they were romantic rivals",
+          "they were roommates",
+          "Brom was his student"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "id": "s07-q4",
+        "question": "What probably happened to Ichabod at the end of the story?",
+        "options": [
+          "he was killed by the Headless Horseman",
+          "he was killed by Brom",
+          "he was turned into a pumpkin",
+          "he ran away out of fear"
+        ],
+        "answerIndex": 3
+      }
+    ]
+  },
+  {
+    "id": "s08",
+    "date": "2026-12-21",
+    "title": "The Mouse, the Bird, and the Sausage",
+    "questions": [
+      {
+        "id": "s08-q1",
+        "question": "What was the bird's job?",
+        "options": [
+          "cooking",
+          "cleaning",
+          "collecting firewood",
+          "fetching water"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "id": "s08-q2",
+        "question": "Why didn't the bird like his job?",
+        "options": [
+          "it was too easy",
+          "it was too difficult",
+          "it was too boring",
+          "the pay was too low"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "id": "s08-q3",
+        "question": "What idea did the bird propose?",
+        "options": [
+          "that they switch jobs",
+          "that they all get new jobs",
+          "that they start their own business",
+          "that they kill the weasel"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "id": "s08-q4",
+        "question": "What is the lesson of the story?",
+        "options": [
+          "don't judge a book by its cover",
+          "the only thing we have to fear is fear itself",
+          "haste makes waste",
+          "don't be jealous of other people's lives"
+        ],
+        "answerIndex": 3
+      }
+    ]
+  },
+  {
+    "id": "s09",
+    "date": "2026-12-28",
+    "title": "William Tell",
+    "questions": [
+      {
+        "id": "s09-q1",
+        "question": "Why did the emperor appoint Gessler as governor?",
+        "options": [
+          "he wanted someone kind to help the people",
+          "he wanted someone mean to oppress the people",
+          "Gessler was his brother",
+          "Gessler paid a bribe"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "id": "s09-q2",
+        "question": "Why was William Tell arrested?",
+        "options": [
+          "he was driving too fast",
+          "he didn't salute the governor's cap",
+          "he was stealing apples",
+          "he killed the governor"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "id": "s09-q3",
+        "question": "Why did William Tell shoot an apple on his son's head?",
+        "options": [
+          "he was forced to do it by Gessler",
+          "he made a friendly bet with Gessler",
+          "Ulrich advised him to do it",
+          "he wanted to show off his skills"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "id": "s09-q4",
+        "question": "Who killed Gessler?",
+        "options": [
+          "William Tell",
+          "Ulrich",
+          "Walter",
+          "the Emperor"
+        ],
+        "answerIndex": 0
+      }
+    ]
+  }
+]

@@ -1,0 +1,800 @@
+[
+  {
+    "id": "p01",
+    "no": 1,
+    "date": "2026-11-09",
+    "phrase": "a shot in the dark",
+    "meaning": "亂槍打鳥",
+    "examples": [
+      {
+        "id": "p01-e1",
+        "en": "I didn't know my plan would work; it was just a shot in the dark.",
+        "zh": "我只是在亂槍打鳥，不知道會不會成功。"
+      },
+      {
+        "id": "p01-e2",
+        "en": "I didn't know the answers to the test question, so I took a shot in the dark.",
+        "zh": "我不知道考試問題的答案，所以亂槍打鳥隨便回答。"
+      }
+    ]
+  },
+  {
+    "id": "p02",
+    "no": 2,
+    "date": "2026-11-10",
+    "phrase": "call it a day",
+    "meaning": "到此為止",
+    "examples": [
+      {
+        "id": "p02-e1",
+        "en": "I'm getting a bit tired now - let's call it a day.",
+        "zh": "我有些累了，今天就到此為止。"
+      },
+      {
+        "id": "p02-e2",
+        "en": "We have done all we can do. We should call it a day and go home.",
+        "zh": "我們能做的都做了，到此為止，回家吧。"
+      }
+    ]
+  },
+  {
+    "id": "p03",
+    "no": 3,
+    "date": "2026-11-11",
+    "phrase": "fall on deaf ears",
+    "meaning": "對牛彈琴；被當耳邊風",
+    "examples": [
+      {
+        "id": "p03-e1",
+        "en": "The teacher tried her best to teach the students, but it all fell on deaf ears.",
+        "zh": "老師已經盡力教學，但都是對牛彈琴。"
+      },
+      {
+        "id": "p03-e2",
+        "en": "Don't bother asking Mom and Dad for money; it will only fall on deaf ears.",
+        "zh": "跟爸媽要錢只會被當耳邊風。"
+      }
+    ]
+  },
+  {
+    "id": "p04",
+    "no": 4,
+    "date": "2026-11-13",
+    "phrase": "out of your element",
+    "meaning": "不適應；不了解",
+    "examples": [
+      {
+        "id": "p04-e1",
+        "en": "Be quiet, Donny! You're out of your element.",
+        "zh": "唐尼，閉嘴！你不了解啦。"
+      },
+      {
+        "id": "p04-e2",
+        "en": "I have never done this kind of job before. I feel that I am out of my element.",
+        "zh": "我沒做過這種工作。我覺得不適應。"
+      }
+    ]
+  },
+  {
+    "id": "p05",
+    "no": 5,
+    "date": "2026-11-16",
+    "phrase": "a diamond in the rough",
+    "meaning": "某人是塊未經雕琢的璞玉",
+    "examples": [
+      {
+        "id": "p05-e1",
+        "en": "Sam may not seem very talented, but he is a diamond in the rough.",
+        "zh": "山姆似乎沒有特殊才能，可是他是塊未經雕琢的璞玉。"
+      },
+      {
+        "id": "p05-e2",
+        "en": "The coach trained her because he thinks she is a diamond in the rough.",
+        "zh": "因為教練覺得她是塊未經雕琢的璞玉，所以決定訓練她。"
+      }
+    ]
+  },
+  {
+    "id": "p06",
+    "no": 6,
+    "date": "2026-11-17",
+    "phrase": "the short end of the stick",
+    "meaning": "吃虧",
+    "examples": [
+      {
+        "id": "p06-e1",
+        "en": "You get to clean the windows but I have to clean the toilet!? I think I got the short end of the stick.",
+        "zh": "你選擦窗，讓我洗馬桶!?我吃虧了。"
+      },
+      {
+        "id": "p06-e2",
+        "en": "You overpaid for those shoes. I think the salesman gave you the short end of the stick.",
+        "zh": "你這雙鞋買太貴了。我覺得你吃虧上當了。"
+      }
+    ]
+  },
+  {
+    "id": "p07",
+    "no": 7,
+    "date": "2026-11-18",
+    "phrase": "in one ear and out the other",
+    "meaning": "左耳進右耳出",
+    "examples": [
+      {
+        "id": "p07-e1",
+        "en": "If I have to listen to something I don't understand, it just goes in one ear and out the other.",
+        "zh": "要是非得讓我聽我不懂的事情，那也只是左耳進右耳出。"
+      },
+      {
+        "id": "p07-e2",
+        "en": "She told her children what to do, but it went in one ear and out the other.",
+        "zh": "她叫小孩做事情，小孩就左耳進右耳出。"
+      }
+    ]
+  },
+  {
+    "id": "p08",
+    "no": 8,
+    "date": "2026-11-19",
+    "phrase": "eat your heart out",
+    "meaning": "…太弱；比…強",
+    "examples": [
+      {
+        "id": "p08-e1",
+        "en": "Belgium beat Brazil in the World Cup. Eat your heart out, Brazil!",
+        "zh": "世界杯足球賽比利時贏了巴西。巴西太弱了！"
+      },
+      {
+        "id": "p08-e2",
+        "en": "I am the best basketball player in the world. Eat your heart out, LeBron!",
+        "zh": "我是全球最棒的籃球員。我比勒布朗強多啦！"
+      }
+    ]
+  },
+  {
+    "id": "p09",
+    "no": 9,
+    "date": "2026-11-20",
+    "phrase": "have eyes in the back of your head",
+    "meaning": "眼觀四方",
+    "examples": [
+      {
+        "id": "p09-e1",
+        "en": "Parents of young children need to have eyes in the back of their heads.",
+        "zh": "幼童的父母需要眼觀四面，時時留意自己的孩子。"
+      },
+      {
+        "id": "p09-e2",
+        "en": "You can't fool this teacher; he's got eyes on the back of his head!",
+        "zh": "這個老師眼觀四面，你整不到他。"
+      }
+    ]
+  },
+  {
+    "id": "p10",
+    "no": 10,
+    "date": "2026-11-23",
+    "phrase": "fair and square",
+    "meaning": "光明正大地",
+    "examples": [
+      {
+        "id": "p10-e1",
+        "en": "We won the match fair and square.",
+        "zh": "這場比賽我們贏得光明正大。"
+      },
+      {
+        "id": "p10-e2",
+        "en": "Don didn't play fair and square.",
+        "zh": "唐沒有光明正大地競爭。"
+      }
+    ]
+  },
+  {
+    "id": "p11",
+    "no": 11,
+    "date": "2026-11-24",
+    "phrase": "a far cry from",
+    "meaning": "天壤之別",
+    "examples": [
+      {
+        "id": "p11-e1",
+        "en": "This apartment is a far cry from the house they had before.",
+        "zh": "這個公寓跟他們之前的房子是天壤之別。"
+      },
+      {
+        "id": "p11-e2",
+        "en": "The new president is a far cry from the previous one.",
+        "zh": "新的總統跟以前的有天壤之別。"
+      }
+    ]
+  },
+  {
+    "id": "p12",
+    "no": 12,
+    "date": "2026-11-25",
+    "phrase": "bet the farm",
+    "meaning": "孤注一擲",
+    "examples": [
+      {
+        "id": "p12-e1",
+        "en": "Don't bet the farm on those stocks.",
+        "zh": "不要在這些股票上孤注一擲。"
+      },
+      {
+        "id": "p12-e2",
+        "en": "It might seem like a good opportunity, but I wouldn't bet the farm on it.",
+        "zh": "雖然看起來是很好的機會，可是不要孤注一擲。"
+      }
+    ]
+  },
+  {
+    "id": "p13",
+    "no": 13,
+    "date": "2026-11-26",
+    "phrase": "feast your eyes on",
+    "meaning": "看到…大飽眼福",
+    "examples": [
+      {
+        "id": "p13-e1",
+        "en": "We walked through the valley, feasting our eyes on the beauty all around us.",
+        "zh": "步行穿過山谷，美麗的景色讓我們大飽眼福。"
+      },
+      {
+        "id": "p13-e2",
+        "en": "The students feasted their eyes on the beautiful paintings at the art museum.",
+        "zh": "藝術博物館裡面的美麗畫作讓學生大飽眼福。"
+      }
+    ]
+  },
+  {
+    "id": "p14",
+    "no": 14,
+    "date": "2026-11-27",
+    "phrase": "play second fiddle to",
+    "meaning": "配角",
+    "examples": [
+      {
+        "id": "p14-e1",
+        "en": "I'm not prepared to play second fiddle to Christina any more - I'm looking for another job!",
+        "zh": "我再也不願意當克莉絲蒂娜的配角了——我要去找別的工作！"
+      },
+      {
+        "id": "p14-e2",
+        "en": "Robin always plays second fiddle to Batman.",
+        "zh": "羅賓是蝙蝠俠的配角。"
+      }
+    ]
+  },
+  {
+    "id": "p15",
+    "no": 15,
+    "date": "2026-11-30",
+    "phrase": "fight fire with fire",
+    "meaning": "以毒攻毒",
+    "examples": [
+      {
+        "id": "p15-e1",
+        "en": "Those methods didn't work; it's time to fight fire with fire.",
+        "zh": "那些方法沒有效。現在需要以毒攻毒。"
+      },
+      {
+        "id": "p15-e2",
+        "en": "If Bob is cheating, then I will cheat, too. I'll fight fire with fire.",
+        "zh": "如果鮑勃作弊，我就要以毒攻毒一起作弊。"
+      }
+    ]
+  },
+  {
+    "id": "p16",
+    "no": 16,
+    "date": "2026-12-02",
+    "phrase": "what goes around comes around",
+    "meaning": "善有善報，惡有惡報",
+    "examples": [
+      {
+        "id": "p16-e1",
+        "en": "You shouldn't be mean to people; what goes around comes around.",
+        "zh": "你不應該刻薄待人；善有善報，惡有惡報。"
+      },
+      {
+        "id": "p16-e2",
+        "en": "He is always so lucky. I guess what goes around comes around.",
+        "zh": "他總是很幸運！應該是善有善報，惡有惡報。"
+      }
+    ]
+  },
+  {
+    "id": "p17",
+    "no": 17,
+    "date": "2026-12-03",
+    "phrase": "turn in one's grave",
+    "meaning": "把死人氣到活過來",
+    "examples": [
+      {
+        "id": "p17-e1",
+        "en": "This new president is so terrible that Mr. Washington must be turning in his grave.",
+        "zh": "新的美國總統太糟了，第一任總統華盛頓先生都要被氣到活過來了"
+      },
+      {
+        "id": "p17-e2",
+        "en": "His comments about the future of the company must have made the founder turn in his grave.",
+        "zh": "他針對公司前景的發言，會把公司創始者都氣到活過來了。"
+      }
+    ]
+  },
+  {
+    "id": "p18",
+    "no": 18,
+    "date": "2026-12-04",
+    "phrase": "muddy the waters",
+    "meaning": "把水攪渾，使...變得更複雜",
+    "examples": [
+      {
+        "id": "p18-e1",
+        "en": "Your contradicting statements only muddy the waters.",
+        "zh": "你講話前後衝突，讓事情變得更複雜了。"
+      },
+      {
+        "id": "p18-e2",
+        "en": "He muddies the waters of public debate by spreading lies.",
+        "zh": "他為了要使社會輿論風向變得更複雜，就到處造謠生事。"
+      }
+    ]
+  },
+  {
+    "id": "p19",
+    "no": 19,
+    "date": "2026-12-07",
+    "phrase": "be all in",
+    "meaning": "全力投入；毫無保留",
+    "examples": [
+      {
+        "id": "p19-e1",
+        "en": "You want me to join your business? I'm all in!",
+        "zh": "你要我加入你的事業？我會全力投入的！"
+      },
+      {
+        "id": "p19-e2",
+        "en": "If you want to get a tattoo, I'm all in.",
+        "zh": "如果你要刺青，我就毫無保留跟你一起刺。"
+      }
+    ]
+  },
+  {
+    "id": "p20",
+    "no": 20,
+    "date": "2026-12-09",
+    "phrase": "asleep at the switch",
+    "meaning": "疏忽職守",
+    "examples": [
+      {
+        "id": "p20-e1",
+        "en": "The prisoner escaped because the guard was asleep at the switch.",
+        "zh": "因為警衛疏忽職守，所以犯人從監獄逃了。"
+      },
+      {
+        "id": "p20-e2",
+        "en": "Sam was fired because he was often asleep at the switch.",
+        "zh": "因為山姆疏忽職守，所以老闆把他開除了。"
+      }
+    ]
+  },
+  {
+    "id": "p21",
+    "no": 21,
+    "date": "2026-12-08",
+    "phrase": "run amok",
+    "meaning": "胡作非為",
+    "examples": [
+      {
+        "id": "p21-e1",
+        "en": "The two dogs ran amok in a school playground.",
+        "zh": "那兩隻狗在學校操場上胡作非為。"
+      },
+      {
+        "id": "p21-e2",
+        "en": "The students are running amok in the classroom.",
+        "zh": "學生在教室裡面胡作非為。"
+      }
+    ]
+  },
+  {
+    "id": "p22",
+    "no": 22,
+    "date": "2026-12-10",
+    "phrase": "throw the baby out with the bath water",
+    "meaning": "把有用和沒用的東西一起丟掉",
+    "examples": [
+      {
+        "id": "p22-e1",
+        "en": "These radical changes will throw the baby out with the bath water.",
+        "zh": "這些極端的改革會把有用和沒用的東西一起丟掉。"
+      },
+      {
+        "id": "p22-e2",
+        "en": "Let's be careful not to throw the baby out with the bath water.",
+        "zh": "小心不要把有用和沒用的東西一起丟掉。"
+      }
+    ]
+  },
+  {
+    "id": "p23",
+    "no": 23,
+    "date": "2026-12-11",
+    "phrase": "bend over backwards for",
+    "meaning": "盡心盡力",
+    "examples": [
+      {
+        "id": "p23-e1",
+        "en": "I've been bending over backward trying to help you, and this is all the thanks I get!",
+        "zh": "我一直盡心盡力幫助你，沒想到你是這樣感謝我的！"
+      },
+      {
+        "id": "p23-e2",
+        "en": "We're friends, but that doesn't mean that you have to bend over backward for me.",
+        "zh": "我們是好朋友，可是你不必對我盡心盡力。"
+      }
+    ]
+  },
+  {
+    "id": "p24",
+    "no": 24,
+    "date": "2026-12-14",
+    "phrase": "bar none",
+    "meaning": "沒有二話",
+    "examples": [
+      {
+        "id": "p24-e1",
+        "en": "This is the best steakhouse in America, bar none.",
+        "zh": "這個牛排館沒有二話是美國最好的。"
+      },
+      {
+        "id": "p24-e2",
+        "en": "Bar none, you are the best students I have ever taught.",
+        "zh": "你們沒有二話是我教過最好的學生。"
+      }
+    ]
+  },
+  {
+    "id": "p25",
+    "no": 25,
+    "date": "2026-12-15",
+    "phrase": "bide one's time",
+    "meaning": "按兵不動",
+    "examples": [
+      {
+        "id": "p25-e1",
+        "en": "She was biding her time until she could get her revenge.",
+        "zh": "她按兵不動，等待報仇的機會。"
+      },
+      {
+        "id": "p25-e2",
+        "en": "There is no hurry, bide your time and wait for the right opportunity.",
+        "zh": "不急，先按兵不動，等到適當的機會再行動。"
+      }
+    ]
+  },
+  {
+    "id": "p26",
+    "no": 26,
+    "date": "2026-12-16",
+    "phrase": "to your heart's content",
+    "meaning": "盡情",
+    "examples": [
+      {
+        "id": "p26-e1",
+        "en": "You have a whole week to yourself, so you can read to your heart's content.",
+        "zh": "你有一個禮拜獨處的時間，可以盡情的讀書。"
+      },
+      {
+        "id": "p26-e2",
+        "en": "I like to sleep to my heart's content every weekend.",
+        "zh": "我每個週末喜歡盡情的睡覺。"
+      }
+    ]
+  },
+  {
+    "id": "p27",
+    "no": 27,
+    "date": "2026-12-17",
+    "phrase": "cook the books",
+    "meaning": "（尤指爲偷錢而）篡改賬目",
+    "examples": [
+      {
+        "id": "p27-e1",
+        "en": "The accountant went to jail for cooking the books.",
+        "zh": "會計人員因為篡改賬目所以坐牢了。"
+      },
+      {
+        "id": "p27-e2",
+        "en": "The investigator suspects that the company cooked the books.",
+        "zh": "警探懷疑公司篡改賬目。"
+      }
+    ]
+  },
+  {
+    "id": "p28",
+    "no": 28,
+    "date": "2026-12-18",
+    "phrase": "I owe you one",
+    "meaning": "我欠你一份人情",
+    "examples": [
+      {
+        "id": "p28-e1",
+        "en": "Thanks for the help, Bill--I owe you one.",
+        "zh": "謝謝你的幫助，比爾——我欠你一份人情。"
+      },
+      {
+        "id": "p28-e2",
+        "en": "If you do this for me, I'll owe you one.",
+        "zh": "要是你幫我這個忙，我就欠你一份人情了。"
+      }
+    ]
+  },
+  {
+    "id": "p29",
+    "no": 29,
+    "date": "2026-12-21",
+    "phrase": "paddle one's own canoe",
+    "meaning": "獨立自主",
+    "examples": [
+      {
+        "id": "p29-e1",
+        "en": "I like to keep to myself and paddle my own canoe.",
+        "zh": "我喜歡離群索居獨立自主。"
+      },
+      {
+        "id": "p29-e2",
+        "en": "You don't need my help, paddle your own canoe.",
+        "zh": "你不需要我幫忙，要獨立自主。"
+      }
+    ]
+  },
+  {
+    "id": "p30",
+    "no": 30,
+    "date": "2026-12-22",
+    "phrase": "dig yourself into a hole",
+    "meaning": "把自己推入困境",
+    "examples": [
+      {
+        "id": "p30-e1",
+        "en": "Every time you make a mistake, you dig yourself into a hole.",
+        "zh": "你每次犯錯就是把自己推入困境。"
+      },
+      {
+        "id": "p30-e2",
+        "en": "David is so stupid! He really dug himself into a hole this time.",
+        "zh": "大衛真笨！他這次真的把自己推入困境了。"
+      }
+    ]
+  },
+  {
+    "id": "p31",
+    "no": 31,
+    "date": "2026-12-23",
+    "phrase": "play into someone's hands",
+    "meaning": "正中下懷",
+    "examples": [
+      {
+        "id": "p31-e1",
+        "en": "My foolish opponent played into my hands.",
+        "zh": "我的笨蛋對手正中我的下懷。"
+      },
+      {
+        "id": "p31-e2",
+        "en": "Stop! Can't you see that you're playing into his hands?",
+        "zh": "等一等!你看不出來你正中他的下懷?"
+      }
+    ]
+  },
+  {
+    "id": "p32",
+    "no": 32,
+    "date": "2026-12-24",
+    "phrase": "pomp and circumstance",
+    "meaning": "隆重儀式",
+    "examples": [
+      {
+        "id": "p32-e1",
+        "en": "After two hours of pomp and circumstance, the diplomas were awarded.",
+        "zh": "在兩小時的隆重儀式過後，頒發了畢業文憑。"
+      },
+      {
+        "id": "p32-e2",
+        "en": "A wedding is a lot of pomp and circumstance.",
+        "zh": "婚禮是一個隆重儀式。"
+      }
+    ]
+  },
+  {
+    "id": "p33",
+    "no": 33,
+    "date": "2026-12-28",
+    "phrase": "by the seat of one's pants",
+    "meaning": "憑感覺",
+    "examples": [
+      {
+        "id": "p33-e1",
+        "en": "He made the decision by the seat of his pants.",
+        "zh": "他憑感覺做決定。"
+      },
+      {
+        "id": "p33-e2",
+        "en": "You can't fly a plane by the seat of your pants.",
+        "zh": "你不可以憑感覺開飛機。"
+      }
+    ]
+  },
+  {
+    "id": "p34",
+    "no": 34,
+    "date": "2026-12-29",
+    "phrase": "come to one's senses",
+    "meaning": "恢復理智",
+    "examples": [
+      {
+        "id": "p34-e1",
+        "en": "It's time she came to her senses and got a job.",
+        "zh": "她應該要恢復理智，好好找工作了吧。"
+      },
+      {
+        "id": "p34-e2",
+        "en": "He finally came to his senses and decided to go to school.",
+        "zh": "他總算恢復理智回學校上課了。"
+      }
+    ]
+  },
+  {
+    "id": "p35",
+    "no": 35,
+    "date": "2026-12-30",
+    "phrase": "get in shape",
+    "meaning": "讓身體狀況變好",
+    "examples": [
+      {
+        "id": "p35-e1",
+        "en": "The doctor told me that I need to get in shape.",
+        "zh": "醫生跟我說我必須鍛鍊，讓身體狀況變好。"
+      },
+      {
+        "id": "p35-e2",
+        "en": "You will never get in shape if you keep eating hamburgers.",
+        "zh": "你繼續吃漢堡的話，身體狀況永遠不會變好。"
+      }
+    ]
+  },
+  {
+    "id": "p36",
+    "no": 36,
+    "date": "2026-12-31",
+    "phrase": "a shot in the arm",
+    "meaning": "激勵",
+    "examples": [
+      {
+        "id": "p36-e1",
+        "en": "The Olympic gold medal victory provided a much-needed shot in the arm to our national pride.",
+        "zh": "得到奧運金牌激勵了人們殷切需要的民族自豪感。"
+      },
+      {
+        "id": "p36-e2",
+        "en": "That inspiring speech was the shot in the arm that I needed.",
+        "zh": "那鼓舞人心的演講恰好激勵了我。"
+      }
+    ]
+  },
+  {
+    "id": "p37",
+    "no": 37,
+    "date": "2026-09-18",
+    "phrase": "red-letter day",
+    "meaning": "值得紀念的日子；喜慶日",
+    "examples": [
+      {
+        "id": "p37-e1",
+        "en": "The day I graduated from college is a red-letter day for me.",
+        "zh": "對我來說大學畢業那天是值得紀念的日子。"
+      },
+      {
+        "id": "p37-e2",
+        "en": "October 10th is a red-letter day in Taiwan.",
+        "zh": "在台灣十月十日是喜慶日。"
+      }
+    ]
+  },
+  {
+    "id": "p38",
+    "no": 38,
+    "date": "2026-10-19",
+    "phrase": "larger than life",
+    "meaning": "特別有魅力；栩栩如生",
+    "examples": [
+      {
+        "id": "p38-e1",
+        "en": "My uncle was a larger-than-life character who filled every room he entered with stories and laughter.",
+        "zh": "我的叔叔是個特別有魅力的人，他進入每一個房間都用故事和歡笑填滿了它。"
+      },
+      {
+        "id": "p38-e2",
+        "en": "The movie was an action spectacle with a hero who was larger than life.",
+        "zh": "這部電影是一場動作視覺盛宴，英雄形象栩栩如生。"
+      }
+    ]
+  },
+  {
+    "id": "p39",
+    "no": 39,
+    "date": "2026-09-24",
+    "phrase": "take after",
+    "meaning": "長得像；與…很像",
+    "examples": [
+      {
+        "id": "p39-e1",
+        "en": "He takes after his father in personality.",
+        "zh": "他的性格與他父親很像。"
+      },
+      {
+        "id": "p39-e2",
+        "en": "I hope our son doesn't take after his grandfather, because he was ugly!",
+        "zh": "我希望我們的兒子不要長得像他爺爺，因為爺爺很醜！"
+      }
+    ]
+  },
+  {
+    "id": "p40",
+    "no": 40,
+    "date": "2026-12-01",
+    "phrase": "fit like a glove",
+    "meaning": "最合適",
+    "examples": [
+      {
+        "id": "p40-e1",
+        "en": "I love this car! It fits me like a glove.",
+        "zh": "我愛這台車！它跟我最合適。"
+      },
+      {
+        "id": "p40-e2",
+        "en": "She decided to major in biology because it fit her like a glove.",
+        "zh": "她決定攻讀生物學，因為對她來說最合適。"
+      }
+    ]
+  },
+  {
+    "id": "p41",
+    "no": 41,
+    "date": "2026-10-02",
+    "phrase": "have big shoes to fill",
+    "meaning": "難以企及前人的成就；珠玉在前",
+    "examples": [
+      {
+        "id": "p41-e1",
+        "en": "The new president has some very big shoes to fill.",
+        "zh": "新任總統難以企及前人的成就。"
+      },
+      {
+        "id": "p41-e2",
+        "en": "As the new CEO, although he is ambitious, he still has big shoes to fill.",
+        "zh": "作為新一任執行長，他雖然雄心勃勃，但要難以企及前人的成就，仍面臨巨大的挑戰。"
+      }
+    ]
+  },
+  {
+    "id": "p42",
+    "no": 42,
+    "date": "2026-11-12",
+    "phrase": "leave someone to their own devices",
+    "meaning": "自行決定；放手處理",
+    "examples": [
+      {
+        "id": "p42-e1",
+        "en": "He seemed to be a responsible person, so I left him to his own devices.",
+        "zh": "看他挺負責的，我就由他自行決定了。"
+      },
+      {
+        "id": "p42-e2",
+        "en": "The boss had great confidence in her abilities, so he left her to her own devices.",
+        "zh": "老闆對她的能力非常有信心，所以放手讓她處理。"
+      }
+    ]
+  }
+]
