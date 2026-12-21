@@ -345,7 +345,7 @@ firestore.rules
 - 頂部：「歡迎，{使用者名稱}」、齒輪。
 - 中間：全螢幕的 `<canvas>` 小球區域（扣掉頂部列、輸入區、底部導覽列）。
 - 底部輸入區：
-  1. 心情顏色選擇：6 個顏色圓點，選中的有外框，下面一行小字顯示心情名稱。必須先選才能送出。
+  1. 心情顏色選擇：6 個顏色圓點，中間有對應的表情符號，選中的有外框，下面一行小字顯示心情名稱。必須先選才能送出。
   2. 文字輸入框：最多 100 字，顯示字數「37 / 100」。
   3. **送出** 按鈕：空白或只有空格時不能按。
 
@@ -360,22 +360,27 @@ firestore.rules
 | `normal` | 普通 | 🙂 | 綠 `#81C784` |
 
 #### 小球行為
-- 每則訊息是一顆小球，球的顏色就是心情顏色，**球上不顯示文字**。
+- 每則訊息是一顆小球，球的顏色就是心情顏色，中間顯示對應的表情符號，**球上不顯示訊息文字**。
 - 小球緩慢漂浮、碰到邊界反彈、球與球之間碰撞後彈開，動作柔和。
-- 球的大小依畫面寬度調整，手機上半徑約 20～28px。
+- 球的大小依畫面寬度調整，手機上半徑約 20～28px；球很多時自動縮小，才有空間漂浮。
 - 最多顯示**最新 100 顆**。超過時，最舊的球淡出消失。
 - 新訊息即時出現（Firestore `onSnapshot`），新球從畫面下方浮上來。
 - **自己發的球**有一圈淡淡的白色外框，只有自己看得到。判斷方式：訊息 ID 在自己的 `users/{uid}.myMessageIds` 裡。
-- **點一下小球** → 彈出卡片顯示：心情 emoji＋名稱（例如「😊 開心」）、訊息內容。點卡片外側或關閉按鈕關閉。
+- **點一下小球** → 彈出卡片顯示：和小球一樣的圓形（顏色＋表情符號）＋心情名稱（例如「開心」）、訊息內容。點卡片外側或關閉按鈕關閉。
 - 不顯示發送者、不顯示發送時間。
 - 離開派對頁面時，停止 Firestore 監聽和動畫，節省流量與電量。
-- 沒有刪除功能，也不限制發送頻率（使用者已確認）。
+- 使用者不能自己刪除訊息。
+
+#### 每日上限與清空（使用者新增）
+- 每人每天最多傳 **10 則**，輸入區顯示「今天還可以傳 N 則」，用完時不能送出。上限寫在 `src/utils/party.js` 的 `DAILY_LIMIT` 和 `firestore.rules` 的 `dailyLimit()`，兩邊要一起改。
+- 每天**台灣時間凌晨 12:00** 全部清空：畫面立刻清掉、次數重新計算。
+- 免費方案沒有定時程式，所以舊訊息由換日後進入（或停留在）派對頁面的人自動刪除；規則只允許刪除今天以前的訊息。
 
 #### 送出流程
 1. 用 `doc(collection(db, 'messages'))` 先產生訊息 ID。
 2. 用 `writeBatch` 一次寫入：
    - `messages/{id}`：`{ text, mood, createdAt: serverTimestamp() }`（**不存任何使用者資訊**）
-   - `users/{uid}`：`myMessageIds` 用 `arrayUnion(id)` 加入
+   - `users/{uid}`：`partyDay` 設為今天凌晨；`myMessageIds` 今天已發過時用 `arrayUnion(id)` 加入，否則重設為 `[id]`
 3. 清空輸入框，保留所選心情。
 
 ---
@@ -389,7 +394,8 @@ users/{uid}
   favPhrases: string[]
   favExamples: string[]
   favQuestions: string[]
-  myMessageIds: string[]      # 自己發過的訊息 ID，只有本人讀得到
+  partyDay: timestamp         # myMessageIds 屬於哪一天（台灣時間凌晨 12:00）
+  myMessageIds: string[]      # 自己當天發過的訊息 ID，只有本人讀得到
   createdAt: timestamp
 
 messages/{messageId}
@@ -404,8 +410,38 @@ rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
 
+    // 台灣時間（UTC+8）今天凌晨 12:00
+    function todayStart() {
+      return (request.time + duration.value(8, 'h')).date() - duration.value(8, 'h');
+    }
+
+    // 每人每天最多幾則訊息，要和 src/utils/party.js 的 DAILY_LIMIT 一致
+    function dailyLimit() {
+      return 10;
+    }
+
     match /users/{uid} {
-      allow read, write: if request.auth != null && request.auth.uid == uid;
+      allow read: if request.auth != null && request.auth.uid == uid;
+      allow create: if request.auth != null && request.auth.uid == uid
+        && partyRecordOk({});
+      allow update: if request.auth != null && request.auth.uid == uid
+        && partyRecordOk(resource.data);
+      allow delete: if false;
+
+      // 今天的發言紀錄只能一次加一則，不能自己刪減或重設，這樣次數限制才有效
+      function partyRecordOk(before) {
+        let after = request.resource.data;
+        let oldIds = before.get('myMessageIds', []);
+        let newIds = after.get('myMessageIds', []);
+        let oldDay = before.get('partyDay', null);
+        let newDay = after.get('partyDay', null);
+        return (newIds == oldIds && newDay == oldDay)
+          || (newDay == todayStart()
+            && newIds.size() <= dailyLimit()
+            && (oldDay == newDay
+              ? newIds.size() == oldIds.size() + 1 && newIds.hasAll(oldIds)
+              : newIds.size() == 1));
+      }
     }
 
     match /messages/{messageId} {
@@ -416,14 +452,23 @@ service cloud.firestore {
         && request.resource.data.text.size() >= 1
         && request.resource.data.text.size() <= 100
         && request.resource.data.mood in ['happy', 'calm', 'sad', 'angry', 'nervous', 'normal']
-        && request.resource.data.createdAt == request.time;
-      allow update, delete: if false;
+        && request.resource.data.createdAt == request.time
+        && recordedToday();
+      allow update: if false;
+      // 只能刪除今天以前的訊息（每天凌晨清空用）
+      allow delete: if request.auth != null && resource.data.createdAt < todayStart();
+
+      // 訊息必須同時記在發送者自己今天的發言紀錄裡
+      function recordedToday() {
+        let me = getAfter(/databases/$(database)/documents/users/$(request.auth.uid)).data;
+        return me.partyDay == todayStart() && messageId in me.myMessageIds;
+      }
     }
   }
 }
 ```
 - 使用者在 Firebase Console → Firestore → 規則 貼上並發布。請告訴使用者怎麼做。
-- 讀取訊息的查詢：`query(collection(db,'messages'), orderBy('createdAt','desc'), limit(100))`。
+- 讀取訊息的查詢：`query(collection(db,'messages'), where('createdAt','>=',今天凌晨), orderBy('createdAt','desc'), limit(100))`。
 
 ### 免費額度注意
 - Spark 方案每天約 5 萬次讀取、2 萬次寫入。一般班級使用遠遠用不完。
@@ -502,5 +547,6 @@ service cloud.firestore {
 - [ ] 錯題複習重複到全對為止；全對時沒有「錯題複習」按鈕。
 - [ ] 在 LINE 裡開連結，會出現「用瀏覽器開啟」提示與複製網址按鈕。
 - [ ] 派對：兩台裝置同時開，一台送出，另一台即時出現；自己的球有外框，別人的沒有。
+- [ ] 每人每天只能傳 10 則；台灣時間凌晨 12:00 訊息清空、次數重算。
 - [ ] 訊息超過 100 字無法送出；Firestore 規則擋掉多餘欄位與修改、刪除。
 - [ ] 淺色、深色模式所有頁面都清楚可讀；手機 360px 寬度版面正常。

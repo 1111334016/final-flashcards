@@ -569,12 +569,16 @@ label {
 
 .dialog {
   width: min(320px, calc(100vw - 32px));
-  padding: 20px;
+  padding: 0;
   border: 1px solid var(--border);
   border-radius: 16px;
   background: var(--surface);
   color: var(--text);
   box-shadow: var(--shadow);
+}
+
+.dialog-body {
+  padding: 20px;
 }
 
 .dialog::backdrop {
@@ -918,6 +922,144 @@ button.option-wrong {
   border: 0;
   background: none;
   text-align: left;
+}
+
+/* 匿名派對 */
+.party {
+  display: flex;
+  flex-direction: column;
+  height: calc(100dvh - var(--bottom-nav-height) - env(safe-area-inset-bottom));
+}
+
+.party .top-bar {
+  flex: none;
+}
+
+.party-main {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.party-stage {
+  position: relative;
+  flex: 1;
+  min-height: 140px;
+  overflow: hidden;
+}
+
+.party-canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.party-hint {
+  position: absolute;
+  inset: 40% 16px auto;
+  margin: 0;
+  color: var(--text-muted);
+  text-align: center;
+  pointer-events: none;
+}
+
+.message-form {
+  flex: none;
+  padding: 6px 12px 10px;
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.moods {
+  display: flex;
+  justify-content: space-around;
+}
+
+.mood {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 50px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.mood-dot {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  font-size: 22px;
+  line-height: 1;
+}
+
+.mood-dot-large {
+  width: 56px;
+  height: 56px;
+  font-size: 34px;
+}
+
+.mood[aria-checked='true'] .mood-dot {
+  outline: 3px solid var(--text);
+  outline-offset: 2px;
+}
+
+.mood-name {
+  margin: 0 0 4px;
+  color: var(--text-muted);
+  font-size: 0.8125rem;
+  text-align: center;
+}
+
+.message-row {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+}
+
+.message-row .text-input {
+  flex: 1;
+  min-width: 0;
+  padding: 8px 12px;
+  line-height: 1.4;
+  resize: none;
+}
+
+.message-status {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 4px;
+  color: var(--text-muted);
+  font-size: 0.8125rem;
+}
+
+.message-status span:last-child {
+  flex: none;
+}
+
+.dialog .message-mood {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.dialog .message-text {
+  max-height: 50dvh;
+  overflow-y: auto;
+  font-size: 1.125rem;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
 }
 
 /* 滑鼠停留效果：只用在有滑鼠的裝置，手機點過後才不會殘留底色 */

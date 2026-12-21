@@ -1,25 +1,8 @@
-import { useEffect, useRef } from 'react'
+import Modal from './Modal.jsx'
 
-// 確認視窗：需要時才放進畫面，按取消或 Esc 會呼叫 onCancel
 export default function ConfirmDialog({ message, confirmLabel, onConfirm, onCancel }) {
-  const ref = useRef(null)
-
-  useEffect(() => {
-    const dialog = ref.current
-    dialog.showModal()
-    return () => dialog.close()
-  }, [])
-
   return (
-    <dialog
-      ref={ref}
-      className="dialog"
-      aria-label={message}
-      onCancel={(e) => {
-        e.preventDefault()
-        onCancel()
-      }}
-    >
+    <Modal label={message} onClose={onCancel}>
       <p>{message}</p>
       <div className="dialog-actions">
         <button type="button" className="button" onClick={onCancel}>
@@ -29,6 +12,6 @@ export default function ConfirmDialog({ message, confirmLabel, onConfirm, onCanc
           {confirmLabel}
         </button>
       </div>
-    </dialog>
+    </Modal>
   )
 }

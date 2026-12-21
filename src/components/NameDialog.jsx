@@ -1,28 +1,12 @@
-import { useEffect, useRef } from 'react'
 import { useAuth } from '../contexts/AuthContext.jsx'
+import Modal from './Modal.jsx'
 import NameForm from './NameForm.jsx'
 
 // 齒輪選單的「修改名稱」
 export default function NameDialog({ onClose }) {
   const { userData, saveName } = useAuth()
-  const ref = useRef(null)
-
-  useEffect(() => {
-    const dialog = ref.current
-    dialog.showModal()
-    return () => dialog.close()
-  }, [])
-
   return (
-    <dialog
-      ref={ref}
-      className="dialog"
-      aria-label="修改名稱"
-      onCancel={(e) => {
-        e.preventDefault()
-        onClose()
-      }}
-    >
+    <Modal label="修改名稱" onClose={onClose}>
       <p>修改名稱</p>
       <NameForm
         initialName={userData.displayName}
@@ -32,6 +16,6 @@ export default function NameDialog({ onClose }) {
           onClose()
         }}
       />
-    </dialog>
+    </Modal>
   )
 }

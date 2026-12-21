@@ -2,8 +2,38 @@ rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
 
+    // 台灣時間（UTC+8）今天凌晨 12:00
+    function todayStart() {
+      return (request.time + duration.value(8, 'h')).date() - duration.value(8, 'h');
+    }
+
+    // 每人每天最多幾則訊息，要和 src/utils/party.js 的 DAILY_LIMIT 一致
+    function dailyLimit() {
+      return 10;
+    }
+
     match /users/{uid} {
-      allow read, write: if request.auth != null && request.auth.uid == uid;
+      allow read: if request.auth != null && request.auth.uid == uid;
+      allow create: if request.auth != null && request.auth.uid == uid
+        && partyRecordOk({});
+      allow update: if request.auth != null && request.auth.uid == uid
+        && partyRecordOk(resource.data);
+      allow delete: if false;
+
+      // 今天的發言紀錄只能一次加一則，不能自己刪減或重設，這樣次數限制才有效
+      function partyRecordOk(before) {
+        let after = request.resource.data;
+        let oldIds = before.get('myMessageIds', []);
+        let newIds = after.get('myMessageIds', []);
+        let oldDay = before.get('partyDay', null);
+        let newDay = after.get('partyDay', null);
+        return (newIds == oldIds && newDay == oldDay)
+          || (newDay == todayStart()
+            && newIds.size() <= dailyLimit()
+            && (oldDay == newDay
+              ? newIds.size() == oldIds.size() + 1 && newIds.hasAll(oldIds)
+              : newIds.size() == 1));
+      }
     }
 
     match /messages/{messageId} {
@@ -14,8 +44,17 @@ service cloud.firestore {
         && request.resource.data.text.size() >= 1
         && request.resource.data.text.size() <= 100
         && request.resource.data.mood in ['happy', 'calm', 'sad', 'angry', 'nervous', 'normal']
-        && request.resource.data.createdAt == request.time;
-      allow update, delete: if false;
+        && request.resource.data.createdAt == request.time
+        && recordedToday();
+      allow update: if false;
+      // 只能刪除今天以前的訊息（每天凌晨清空用）
+      allow delete: if request.auth != null && resource.data.createdAt < todayStart();
+
+      // 訊息必須同時記在發送者自己今天的發言紀錄裡
+      function recordedToday() {
+        let me = getAfter(/databases/$(database)/documents/users/$(request.auth.uid)).data;
+        return me.partyDay == todayStart() && messageId in me.myMessageIds;
+      }
     }
   }
 }
