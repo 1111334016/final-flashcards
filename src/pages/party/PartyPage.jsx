@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import Modal from '../../components/Modal.jsx'
 import TopBar from '../../components/TopBar.jsx'
 import { useAuth } from '../../contexts/AuthContext.jsx'
+import { useKeyboardArea } from '../../hooks/useKeyboardArea.js'
 import { useTaipeiDay } from '../../hooks/useTaipeiDay.js'
 import { MOODS } from '../../utils/party.js'
 import { deleteOldMessages, subscribeMessages } from '../../utils/partyApi.js'
@@ -14,6 +15,7 @@ const NO_IDS = []
 export default function PartyPage() {
   const { userData } = useAuth()
   const day = useTaipeiDay()
+  const keyboardArea = useKeyboardArea()
   // 都記著屬於哪一天，凌晨換日後舊的就不再顯示
   const [feed, setFeed] = useState(null)
   const [selected, setSelected] = useState(null)
@@ -44,7 +46,8 @@ export default function PartyPage() {
   const closeMessage = () => setSelected(null)
 
   return (
-    <div className="party">
+    // 打字時整個派對畫面只佔鍵盤上方的範圍，「送出」才不會被擋住
+    <div className={keyboardArea ? 'party party-typing' : 'party'} style={keyboardArea ?? undefined}>
       <TopBar title={`歡迎，${userData.displayName}`} />
       <main className="party-main">
         <div className="party-stage">

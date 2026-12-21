@@ -28,7 +28,14 @@ export default function MessageForm({ day, sentCount }) {
   }
 
   return (
-    <form className="message-form" onSubmit={onSubmit}>
+    <form
+      className="message-form"
+      onSubmit={onSubmit}
+      // 打字中點心情或送出時不要收起鍵盤，否則按鈕會在點下去的瞬間移位
+      onMouseDown={(e) => {
+        if (e.target.closest('button')) e.preventDefault()
+      }}
+    >
       <div className="moods" role="radiogroup" aria-label="心情">
         {Object.entries(MOODS).map(([key, { name }]) => (
           <button

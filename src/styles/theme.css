@@ -931,6 +931,21 @@ button.option-wrong {
   height: calc(100dvh - var(--bottom-nav-height) - env(safe-area-inset-bottom));
 }
 
+/* top 和 height 由 useKeyboardArea 提供；蓋住底部導覽列 */
+.party-typing {
+  position: fixed;
+  right: 0;
+  left: 0;
+  z-index: 20;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  background: var(--bg);
+}
+
+.party-typing .party-stage {
+  min-height: 0;
+}
+
 .party .top-bar {
   flex: none;
 }
