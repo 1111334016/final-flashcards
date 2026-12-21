@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
+import { useAuth } from '../contexts/AuthContext.jsx'
 import { useTheme } from '../contexts/ThemeContext.jsx'
+import NameDialog from './NameDialog.jsx'
 
 const THEME_OPTIONS = [
   { value: 'system', label: '跟隨系統' },
@@ -9,7 +11,9 @@ const THEME_OPTIONS = [
 
 export default function SettingsMenu() {
   const { theme, setTheme } = useTheme()
+  const { logout } = useAuth()
   const [open, setOpen] = useState(false)
+  const [renaming, setRenaming] = useState(false)
   const rootRef = useRef(null)
   const buttonRef = useRef(null)
 
@@ -56,6 +60,16 @@ export default function SettingsMenu() {
       </button>
       {open && (
         <div className="settings-menu">
+          <button
+            type="button"
+            className="settings-option settings-action"
+            onClick={() => {
+              setOpen(false)
+              setRenaming(true)
+            }}
+          >
+            修改名稱
+          </button>
           <fieldset>
             <legend>外觀</legend>
             {THEME_OPTIONS.map((option) => (
@@ -71,8 +85,12 @@ export default function SettingsMenu() {
               </label>
             ))}
           </fieldset>
+          <button type="button" className="settings-option settings-action" onClick={logout}>
+            登出
+          </button>
         </div>
       )}
+      {renaming && <NameDialog onClose={() => setRenaming(false)} />}
     </div>
   )
 }

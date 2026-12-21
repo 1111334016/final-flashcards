@@ -867,6 +867,59 @@ button.option-wrong {
   font-weight: 700;
 }
 
+/* 登入與名稱 */
+.app-plain {
+  padding-bottom: 0;
+}
+
+.welcome {
+  display: grid;
+  gap: 16px;
+  padding: 18dvh 24px 24px;
+  text-align: center;
+}
+
+.welcome h1,
+.welcome p {
+  margin: 0;
+}
+
+.name-form {
+  display: grid;
+  gap: 16px;
+}
+
+.text-input {
+  width: 100%;
+  min-height: 48px;
+  padding: 0 14px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--bg);
+}
+
+.form-error {
+  margin: 0;
+  color: var(--wrong);
+}
+
+.notice {
+  padding: 16px;
+}
+
+.url {
+  overflow-wrap: anywhere;
+  color: var(--text-muted);
+  user-select: all;
+}
+
+.settings-action {
+  width: 100%;
+  border: 0;
+  background: none;
+  text-align: left;
+}
+
 /* 滑鼠停留效果：只用在有滑鼠的裝置，手機點過後才不會殘留底色 */
 @media (hover: hover) {
   /* 用滑鼠拖曳卡片時不要選取到文字 */
