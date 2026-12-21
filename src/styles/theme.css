@@ -55,9 +55,11 @@ body {
   line-height: 1.6;
 }
 
+/* 輸入框的字至少要 16px，否則 iPhone 點下去會自動放大畫面 */
 button,
 input,
-select {
+select,
+textarea {
   font: inherit;
   color: inherit;
 }
