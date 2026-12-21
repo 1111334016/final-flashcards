@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Navigate, useLocation, useNavigate, useParams, useSearchParams } from 'react-router-dom'
-import Star from '../../components/Star.jsx'
+import PhraseContent from '../../components/PhraseContent.jsx'
 import SwipeDeck from '../../components/SwipeDeck.jsx'
 import TopBar from '../../components/TopBar.jsx'
 import { useFavorites } from '../../contexts/FavoritesContext.jsx'
@@ -45,33 +45,6 @@ export default function PhraseDetail() {
           )}
         />
       </main>
-    </>
-  )
-}
-
-// items：要顯示的項目（'phrase' 或例句 ID）。沒有 'phrase' 時，片語只當標題、不顯示中文
-function PhraseContent({ phrase, items }) {
-  return (
-    <>
-      <div className="phrase-head">
-        <div className="phrase-title">
-          <h2 lang="en">{phrase.phrase}</h2>
-          <Star type="phrase" id={phrase.id} label="片語" />
-        </div>
-        {items.includes('phrase') && <p className="phrase-meaning">{phrase.meaning}</p>}
-      </div>
-      {phrase.examples.map(
-        (example, i) =>
-          items.includes(example.id) && (
-            <section key={example.id} className="example">
-              <div className="example-en">
-                <p lang="en">{example.en}</p>
-                <Star type="example" id={example.id} label={`例句 ${i + 1}`} />
-              </div>
-              <p className="example-zh">{example.zh}</p>
-            </section>
-          ),
-      )}
     </>
   )
 }

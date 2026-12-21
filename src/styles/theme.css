@@ -10,6 +10,11 @@
   --star: #e09600;
   --correct: #176b3a;
   --correct-soft: #dff4e6;
+  --wrong: #b3261e;
+  --wrong-soft: #fce4e2;
+  --unsure: #8a5300;
+  --unsure-soft: #fdeccd;
+  --on-accent: #ffffff;
   --shadow: 0 8px 24px rgb(30 35 48 / 16%);
   --max-width: 640px;
   --top-bar-height: 56px;
@@ -28,6 +33,11 @@
   --star: #ffce4a;
   --correct: #86e0a6;
   --correct-soft: #1d3d2b;
+  --wrong: #ffaaa2;
+  --wrong-soft: #4d2523;
+  --unsure: #ffcb7d;
+  --unsure-soft: #463315;
+  --on-accent: #13161f;
   --shadow: 0 8px 24px rgb(0 0 0 / 50%);
 }
 
@@ -528,6 +538,335 @@ label {
   font-size: 0.9375rem;
 }
 
+/* 按鈕與確認視窗 */
+.button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.button-primary {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.button-wide {
+  width: 100%;
+  min-height: 52px;
+  font-size: 1.0625rem;
+}
+
+.text-button {
+  flex: none;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 8px;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.dialog {
+  width: min(320px, calc(100vw - 32px));
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--shadow);
+}
+
+.dialog::backdrop {
+  background: rgb(0 0 0 / 50%);
+}
+
+.dialog p {
+  margin: 0 0 20px;
+}
+
+.dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+/* 測驗設定 */
+.quiz-setup {
+  display: grid;
+  gap: 16px;
+}
+
+.setup-group {
+  min-width: 0;
+  margin: 0;
+  padding: 8px 16px 12px;
+}
+
+.setup-group legend {
+  float: left;
+  width: 100%;
+  padding: 4px 0;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+}
+
+.setup-type,
+.setup-mode {
+  clear: both;
+}
+
+.setup-type + .setup-type {
+  border-top: 1px solid var(--border);
+}
+
+.check-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  cursor: pointer;
+}
+
+.check-row input {
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  accent-color: var(--accent);
+}
+
+.setup-fav {
+  padding: 0 16px;
+}
+
+.setup-error {
+  margin: 0 0 12px 32px;
+  color: var(--wrong);
+  font-size: 0.9375rem;
+}
+
+.setup-mode button {
+  flex: 1;
+}
+
+.setup-mode + .count-input {
+  margin: 12px 0 4px;
+}
+
+.count-input {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 12px 32px;
+}
+
+.count-input input {
+  width: 84px;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--bg);
+  text-align: center;
+}
+
+.count-hint {
+  width: 100%;
+  margin: 0;
+  color: var(--unsure);
+  font-size: 0.875rem;
+}
+
+/* 翻頁閃存卡 */
+.flip-card {
+  position: relative;
+  perspective: 1200px;
+}
+
+.flip-inner {
+  display: grid;
+  width: 100%;
+  min-height: min(360px, 52dvh);
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  transform-style: preserve-3d;
+  transition: transform 0.5s;
+}
+
+.flip-inner.flipped {
+  transform: rotateY(180deg);
+}
+
+.flip-face {
+  position: relative;
+  display: flex;
+  grid-area: 1 / 1;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  padding: 72px 20px 32px;
+  box-shadow: 0 4px 16px rgb(0 0 0 / 10%);
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.flip-back {
+  transform: rotateY(180deg);
+}
+
+.flip-tag {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  max-width: calc(100% - 80px);
+  text-align: left;
+}
+
+.flip-text {
+  min-width: 0;
+  font-size: 1.375rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.flip-star {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flip-inner {
+    transition: none;
+  }
+}
+
+.grade-buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.grade {
+  min-height: 56px;
+  border: 1px solid currentColor;
+  border-radius: 14px;
+  font-size: 1.125rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.grade-good {
+  background: var(--correct-soft);
+  color: var(--correct);
+}
+
+.grade-unsure {
+  background: var(--unsure-soft);
+  color: var(--unsure);
+}
+
+.grade-bad {
+  background: var(--wrong-soft);
+  color: var(--wrong);
+}
+
+/* 測驗閱讀題 */
+button.option {
+  min-height: 48px;
+  background: var(--surface);
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+}
+
+button.option:disabled {
+  cursor: default;
+}
+
+button.option-correct {
+  background: var(--correct-soft);
+  color: var(--correct);
+}
+
+button.option-wrong {
+  border-color: var(--wrong);
+  background: var(--wrong-soft);
+  color: var(--wrong);
+}
+
+/* 測驗結果與錯題 */
+.score {
+  padding: 16px 0 24px;
+  text-align: center;
+}
+
+.score p {
+  margin: 0;
+}
+
+.score .score-percent {
+  color: var(--accent);
+  font-size: 4rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.wrong-link {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  min-height: 52px;
+}
+
+.wrong-text {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.wrong-count {
+  flex: none;
+  color: var(--wrong);
+}
+
+.result-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.result-actions .button {
+  flex: 1;
+  min-height: 52px;
+}
+
+.detail-card {
+  padding: 16px 20px 20px;
+}
+
+.example-source {
+  margin: 16px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.review-message {
+  padding-top: 72px;
+  text-align: center;
+}
+
+.review-message p {
+  margin: 0 0 32px;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
 /* 滑鼠停留效果：只用在有滑鼠的裝置，手機點過後才不會殘留底色 */
 @media (hover: hover) {
   /* 用滑鼠拖曳卡片時不要選取到文字 */
@@ -544,8 +883,12 @@ label {
     background: var(--accent-soft);
   }
 
-  .button:hover {
+  .button:not(.button-primary):hover:not(:disabled) {
     background: var(--accent-soft);
+  }
+
+  button.option:hover:not(:disabled) {
+    border-color: var(--accent);
   }
 
   .big-button:hover {
